@@ -1,7 +1,6 @@
 Integration of Dirac delta function from 0 to t:
 
-The area under the whole curve is 1, so we can take the area under the curve for t>=0 to be 
-0.5 and the area under the curve for t<=0 to also be 0.5. This function tends to infinity as t approaches zero.
+The area under the whole curve is 1, so we can take the area under the curve for t>=0 to be 0.5 and the area under the curve for t<=0 to also be 0.5. This function tends to infinity as t approaches zero.
 
 Case 1: When t>0, the area under the function between the bounds is equal to 0.5, as for for any t>0, delta(t)=0 and the function tends to infinity only at zero (or infinitesimally close to zero, we can say this is smaller than any positive real number epsilon).
 Case 2: Similarly when t<0, the area of the function is -0.5 because the limits go from 0 to a negative number t.
